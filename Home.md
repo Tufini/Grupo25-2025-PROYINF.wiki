@@ -11,3 +11,6 @@ Los elementos trabajados son los siguientes:
 - Diseñar un apartado para firmar documentos donde se debe autenticar al cliente vía biometría facial y clave única. Luego realizar la Firma Digital Avanzada utilizando los servicios de una entidad certificadora
 - Ser capaces de efectuar los prestamos (desembolso)
 - Diseñar un sistema de cobranza. Puede ser con cuotas
+
+** _Criterios de Éxito_:
+- 
