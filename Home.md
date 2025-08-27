@@ -11,7 +11,7 @@ Los elementos trabajados son los siguientes:
 - Diseñar un apartado para firmar documentos donde se debe autenticar al cliente vía biometría facial y clave única. Luego realizar la Firma Digital Avanzada utilizando los servicios de una entidad certificadora
 - Ser capaces de efectuar los prestamos (desembolso)
 - Diseñar un sistema de cobranza. Puede ser con cuotas
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Criterios de Éxito_:
 - Dado un cliente que desea postular a un prestamo, el sistema le permite simular y postular a un préstamo. Cuando ocurre dicha solicitud, el sistema debe revisar sus datos y antecedentes monetarios. En caso de ser aprobado entonces el cliente va a recibir su prestamo, que con el tiempo por el mismo sistema será cobrado.
 - Dado un cliente que desea postular a un prestamo, el sistema le permite simular y postular a un préstamo. Cuando ocurre dicha solicitud, el sistema debe revisar sus datos y antecedentes monetarios. En caso de ser rechazado entonces el cliente no recibira el dinero solicitado.
