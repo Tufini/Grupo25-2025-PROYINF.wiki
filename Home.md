@@ -1,6 +1,6 @@
 # GrupoXX-2025-PROYINF
 Los elementos trabajados son los siguientes:
-* Objetivos:
+* _Objetivos_:
 - Diseñar un nuevo servicio de venta y operación de préstamos de consumo para clientes del segmento de personas naturales
 - Digitalizar los procesos críticos de un préstamo de consumo optimizando las principales KPI's y SLA's
 - Facilitar una auto atención de los clientes a través de canales digitales tales como Web y APP
