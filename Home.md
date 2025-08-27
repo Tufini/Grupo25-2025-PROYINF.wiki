@@ -1,2 +1,13 @@
 # GrupoXX-2025-PROYINF
 Los elementos trabajados son los siguientes:
+* Objetivos:
+- Diseñar un nuevo servicio de venta y operación de préstamos de consumo para clientes del segmento de personas naturales
+- Digitalizar los procesos críticos de un préstamo de consumo optimizando las principales KPI's y SLA's
+- Facilitar una auto atención de los clientes a través de canales digitales tales como Web y APP
+- Tener Campaña (proceso de evaluación masiva de clientes potenciales)
+- Diseñar una simulación de préstamo
+- Diseñar una solicitud de préstamo que capture todos los antecedentes personales del cliente
+- Poder hacer una evaluación de riesgo de cara a la desición final de la aprobación o rechazo del préstamo guíandose por un modelo de base SCORING y reglas de EVAL de riesgo
+- Diseñar un apartado para firmar documentos donde se debe autenticar al cliente vía biometría facial y clave única. Luego realizar la Firma Digital Avanzada utilizando los servicios de una entidad certificadora
+- Ser capaces de efectuar los prestamos (desembolso)
+- Diseñar un sistema de cobranza. Puede ser con cuotas
