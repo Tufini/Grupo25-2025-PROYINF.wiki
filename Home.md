@@ -12,5 +12,5 @@ Los elementos trabajados son los siguientes:
 - Ser capaces de efectuar los prestamos (desembolso)
 - Diseñar un sistema de cobranza. Puede ser con cuotas
 
-** _Criterios de Éxito_:
+* _Criterios de Éxito_:
 - 
