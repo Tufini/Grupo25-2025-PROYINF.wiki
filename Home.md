@@ -17,3 +17,9 @@ Los elementos trabajados son los siguientes:
 - Dentro de un apartado especifico que un cliente pueda simular un prestamo
 - Dado un cliente que desea postular a un prestamo, el sistema le permite simular y postular a un préstamo. Cuando ocurre dicha solicitud, el sistema debe revisar sus datos y antecedentes monetarios. En caso de ser aprobado entonces el cliente va a recibir su prestamo, que con el tiempo por el mismo sistema será cobrado.
 - Dado un cliente que desea postular a un prestamo, el sistema le permite simular y postular a un préstamo. Cuando ocurre dicha solicitud, el sistema debe revisar sus datos y antecedentes monetarios. En caso de ser rechazado entonces el cliente no recibira el dinero solicitado.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+* _Actores Relevantes_:
+- Persona/Usuario natural que desea solicitar un préstamo de consumo
+- Sistema de una entidad bancaria para poder hacer el deposito del prestamo y donde se paguen los cobros
+- API's del registro civil para poder comprobar claves unicas
+- El propio sistema que gestiona los préstamos de consumo 
