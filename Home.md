@@ -1,4 +1,4 @@
-# GrupoXX-2025-PROYINF
+# Grupo25-2025-PROYINF
 Los elementos trabajados son los siguientes:
 * _Objetivos_:
 - Diseñar un nuevo servicio de venta y operación de préstamos de consumo para clientes del segmento de personas naturales
