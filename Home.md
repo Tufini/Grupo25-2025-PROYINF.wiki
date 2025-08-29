@@ -28,4 +28,4 @@ Los elementos trabajados son los siguientes:
 - Aquí va el diagrama de contexto
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Modelo de dominio_:
-- Aquí va el diagrama de contexto
+- Aquí va el Modelo de dominio [Modelo de dominio]https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Modelo-de-dominio
