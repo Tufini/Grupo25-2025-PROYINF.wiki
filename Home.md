@@ -13,5 +13,7 @@ Los elementos trabajados son los siguientes:
 - Diseñar un sistema de cobranza. Puede ser con cuotas
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Criterios de Éxito_:
+- Posibles nuevos clientes/usuarios reciban a través de un correo campaña de los prestamos
+- Dentro de un apartado especifico que un cliente pueda simular un prestamo
 - Dado un cliente que desea postular a un prestamo, el sistema le permite simular y postular a un préstamo. Cuando ocurre dicha solicitud, el sistema debe revisar sus datos y antecedentes monetarios. En caso de ser aprobado entonces el cliente va a recibir su prestamo, que con el tiempo por el mismo sistema será cobrado.
 - Dado un cliente que desea postular a un prestamo, el sistema le permite simular y postular a un préstamo. Cuando ocurre dicha solicitud, el sistema debe revisar sus datos y antecedentes monetarios. En caso de ser rechazado entonces el cliente no recibira el dinero solicitado.
