@@ -25,7 +25,7 @@ Los elementos trabajados son los siguientes:
 - El propio sistema que gestiona los préstamos de consumo 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Diagrama de contexto_:
-- Aquí va el diagrama de contexto
+- Acceso al diagrama de contexto [Diagrama de contexto](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Diagrama-de-contexto)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Modelo de dominio_:
-- Aquí va el Modelo de dominio [Modelo de dominio](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Modelo-de-dominio)
+- Acceso al Modelo de dominio [Modelo de dominio](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Modelo-de-dominio)
