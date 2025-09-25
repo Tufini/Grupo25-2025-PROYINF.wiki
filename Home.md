@@ -21,8 +21,10 @@ Los elementos trabajados son los siguientes:
 * _Actores Relevantes_:
 - Persona/Usuario natural que desea solicitar un préstamo de consumo
 - Sistema de una entidad bancaria para poder hacer el deposito del préstamo y donde se paguen los cobros
-- API's del registro civil para poder comprobar claves únicas
-- El propio sistema que gestiona los préstamos de consumo 
+- API's del registro civil para poder comprobar claves únicas (Autenticación)
+- El propio sistema que gestiona los préstamos de consumo
+- Sistema de campañas
+- Un sistema para chequear el historial bancario
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Diagrama de contexto_:
 - Acceso al diagrama de contexto [Diagrama de contexto](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Diagrama-de-contexto)
