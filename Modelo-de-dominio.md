@@ -1,2 +1,2 @@
 
-<img width="1700" height="1641" alt="MODELO DE DOMINIO (1)" src="https://github.com/user-attachments/assets/4aca25cd-6f96-4a45-8d70-4d67948363fc" />
+![MODELO DE DOMINIO](https://github.com/user-attachments/assets/4bc833b0-b214-4acc-a7d9-4e0e42491882)
