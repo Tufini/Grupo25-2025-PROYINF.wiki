@@ -31,3 +31,6 @@ Los elementos trabajados son los siguientes:
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Modelo de dominio_:
 - Acceso al Modelo de dominio [Modelo de dominio](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Modelo-de-dominio)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+* _Diagramas de secuencia_:
+- Acceso a los diagramas de secuencia [Diagramas de secuencia](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Diagramas-de-secuencia)
