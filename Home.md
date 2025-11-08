@@ -34,3 +34,6 @@ Los elementos trabajados son los siguientes:
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Diagramas de secuencia_:
 - Acceso a los diagramas de secuencia [Diagramas de secuencia](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Diagramas-de-secuencia)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+* _Servicios_:
+- Acceso a la pestaña servicios [Servicios](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Servicios)
