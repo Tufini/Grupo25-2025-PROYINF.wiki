@@ -37,3 +37,6 @@ Los elementos trabajados son los siguientes:
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 * _Servicios_:
 - Acceso a la pestaña servicios [Servicios](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Servicios)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+* _Resultados finales_:
+- Acceso a la pestaña de resultados [Resultados finales](https://github.com/Tufini/Grupo25-2025-PROYINF/wiki/Resultados-finales)
